@@ -1,0 +1,8 @@
+node_modules/
+android/.gradle/
+android/app/build/
+*.log
+.env
+venv/
+__pycache__/
+*.pkl

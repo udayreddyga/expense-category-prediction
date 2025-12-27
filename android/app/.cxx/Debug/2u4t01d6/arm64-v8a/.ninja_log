@@ -1,0 +1,20 @@
+# ninja log v5
+1	26	0	C:/Users/ganga/Downloads/ExpenseApp/android/app/.cxx/Debug/2u4t01d6/arm64-v8a/CMakeFiles/cmake.verify_globs	cf1c6e1a70ee816
+24	6956	7884791459773206	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/31f26fde3f6b9dc56b51257c83544cee/renderer/components/safeareacontext/EventEmitters.cpp.o	9fae950f55c68dde
+31	5903	7884791449125671	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/c2c3e6888e2ec66d16f04861ae1a94c2/jni/react/renderer/components/safeareacontext/States.cpp.o	b2e49818339c9fb0
+45	11522	7884791505592482	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/08dd946202ea2830b523ca3a0cc38e77/components/safeareacontext/ComponentDescriptors.cpp.o	b550e8a7dd7f6d37
+70	9716	7884791487263746	CMakeFiles/appmodules.dir/OnLoad.cpp.o	974bcf597e941942
+37	7892	7884791466896187	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/f852b2e3e5a7c0e17512dcdf48da50b1/source/codegen/jni/safeareacontext-generated.cpp.o	49c5a0f21b10b162
+1	12	0	clean	659ad34b3d3c6968
+18	10818	7884791498446572	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/c2c3e6888e2ec66d16f04861ae1a94c2/jni/react/renderer/components/safeareacontext/Props.cpp.o	dbb1331393962082
+79	10054	7884791490657965	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/eb254e800c5cb6430466c8de79a9134e/components/safeareacontext/RNCSafeAreaViewState.cpp.o	71b3ee0c92240111
+53	10142	7884791491675785	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/4e88a51d2f245661b93971c637442f6d/react/renderer/components/safeareacontext/ShadowNodes.cpp.o	7493e5cae7cd22d3
+87	11831	7884791508793238	safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir/eb254e800c5cb6430466c8de79a9134e/components/safeareacontext/RNCSafeAreaViewShadowNode.cpp.o	dc03f953ac3a3d07
+26	824	7884796303427974	build.ninja	40ffb2efdd250523
+61	12607	7884791516426118	CMakeFiles/appmodules.dir/C_/Users/ganga/Downloads/ExpenseApp/android/app/build/generated/autolinking/src/main/jni/autolinking.cpp.o	b952d7f06463f5f
+11831	12029	7884791510826857	C:/Users/ganga/Downloads/ExpenseApp/android/app/build/intermediates/cxx/Debug/2u4t01d6/obj/arm64-v8a/libreact_codegen_safeareacontext.so	a6e05e4d3eb41027
+12608	12717	7884791517805078	C:/Users/ganga/Downloads/ExpenseApp/android/app/build/intermediates/cxx/Debug/2u4t01d6/obj/arm64-v8a/libappmodules.so	4d718d7a8c4d8de9
+1	21	0	C:/Users/ganga/Downloads/ExpenseApp/android/app/.cxx/Debug/2u4t01d6/arm64-v8a/CMakeFiles/cmake.verify_globs	cf1c6e1a70ee816
+10	56	0	C:/Users/ganga/Downloads/ExpenseApp/android/app/.cxx/Debug/2u4t01d6/arm64-v8a/CMakeFiles/cmake.verify_globs	cf1c6e1a70ee816
+12	48	0	C:/Users/ganga/Downloads/ExpenseApp/android/app/.cxx/Debug/2u4t01d6/arm64-v8a/CMakeFiles/cmake.verify_globs	cf1c6e1a70ee816
+7	39	0	C:/Users/ganga/Downloads/ExpenseApp/android/app/.cxx/Debug/2u4t01d6/arm64-v8a/CMakeFiles/cmake.verify_globs	cf1c6e1a70ee816
