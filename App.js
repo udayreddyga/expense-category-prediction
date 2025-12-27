@@ -10,7 +10,6 @@ import {
 import axios from "axios";
 
 const API_BASE = "http://localhost:5000"; 
-// adb reverse tcp:5000 tcp:5000 is REQUIRED
 
 export default function App() {
   const [text, setText] = useState("");
